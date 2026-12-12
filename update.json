@@ -1,7 +1,7 @@
 {
   "versionCode": 1120,
   "versionName": "1.1.2",
-  "downloadUrl": "https://cdn.jsdelivr.net/gh/haohan88615/kk-music-update@main/KKMusic-1.1.2-car.apk",
+  "downloadUrl": "https://ghfast.top/https://raw.githubusercontent.com/haohan88615/kk-music-update/main/KKMusic-1.1.2-car.apk",
   "updateLog": "1.增加Github‑CDN自动更新功能（支持网络更新+U盘兜底更新）\n2.修复方向盘切歌映射问题，MediaSession完整适配DiLink车机\n3.导航播报自动压低音乐音量，解决导航后音乐永久静音\n4.K歌一键原唱/伴奏自动切换，麦克风直通、电平增益调节、实时电平面板\n5.播放页按钮放大、歌词放大，歌词平滑滚动动画，修复切歌歌词串台bug\n6.切后台/失去焦点自动暂停，K歌模式可临时关闭后台暂停\n7.应用改名为KK音乐，全新应用图标\n8.右上角调试面板，显示K歌、音频、麦克风、版本信息",
   "forceUpdate": false
 }
