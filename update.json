@@ -1,0 +1,7 @@
+{
+  "versionCode":1120,
+  "versionName":"1.1.2",
+  "downloadUrl":"https://cdn.jsdelivr.net/gh/haohan88615/kk-music-update@main/KKMusic-1.1.2-car.apk",
+  "updateLog":"1.增加自动更新功能\n2.修复方向盘切歌映射问题\n3.导航播报音乐音量自动压低\n4.K歌一键原唱伴奏切换\n5.修复歌词串台、放大播放页按钮、平滑歌词滚动",
+  "forceUpdate":false
+}
