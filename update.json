@@ -1,7 +1,7 @@
 {
-  "versionCode": 1140,
-  "versionName": "1.1.4",
-  "downloadUrl": "https://ghfast.top/https://raw.githubusercontent.com/haohan88615/kk-music-update/main/KKMusic-1.1.4-car.apk",
-  "updateLog": "1.换全新应用图标：照片艺术化柔焦头像，深蓝圆底\n2.修复无麦K歌采集不到声音：麦克风优先走语音识别通道，采样率 48k/44.1k 自适应，AEC 不再强制开启\n3.修复话筒回放写不进（-3）：输出轨道不可用自动降级，录音异常自动重建轨道\n4.调试面板新增 写/轨/权限 三行，便于定位车机麦克风问题\n5.沿用：GitHub-CDN自动更新、方向盘切歌、导航播报压低音量、K歌原唱↔伴奏一键切换、歌词平滑滚动、切后台自动暂停",
+  "versionCode": 1150,
+  "versionName": "1.1.5",
+  "downloadUrl": "https://ghfast.top/https://raw.githubusercontent.com/haohan88615/kk-music-update/main/KKMusic-1.1.5-car.apk",
+  "updateLog": "1.应用改名 KK Music，图标换成插画艺术风头像（青蓝底+橘红笔触）\n2.更新清单三线路自动挑最新（jsDelivr / ghfast / gh-proxy）\n3.修复无麦K歌收音：语音识别通道优先，48k/44.1k 自适应\n4.修复话筒回放写不进（-3）：轨道不可用自动降级重建\n5.面板新增 写/轨/权限 诊断行，便于定位车机麦克风",
   "forceUpdate": false
 }
