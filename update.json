@@ -1,7 +1,7 @@
 {
-  "versionCode": 1170,
-  "versionName": "1.1.7",
-  "downloadUrl": "https://ghfast.top/https://raw.githubusercontent.com/haohan88615/kk-music-update/main/KKMusic-1.1.7-car.apk",
-  "updateLog": "1.无麦K歌话筒修复：真车自检发现 48k 的语音识别通道只有底噪，44.1k 正常；改为按「录音源+采样率」组合逐个试\n2.默认优先用 VOICE_RECOGNITION@44.1kHz，不通就自动换 MIC/DEFAULT@48k、16k 等共 9 组\n3.读到静音自动换下一组配置重试，最多 6 次，面板实时显示当前源和采样率\n4.保留话筒自检、路由显示、写回放修复、无麦K歌伴奏自动切换、插画图标与自动更新",
+  "versionCode": 1180,
+  "versionName": "1.1.8",
+  "downloadUrl": "https://ghfast.top/https://raw.githubusercontent.com/haohan88615/kk-music-update/main/KKMusic-1.1.8-car.apk",
+  "updateLog": "1.话筒音量放大：新增自动增益，说话/敲麦声偏小时自动逐级放大（最高约 8 倍），太响自动收一点防破音\n2.面板新增「自动×倍数」实时显示，手动增益可调到 4.4（每点一次 +0.4）\n3.静音判定阈值降到 120，不再把车机底噪误判成静音反复换通道\n4.保留：44.1k 语音识别优先的 9 组录音配置轮巡、话筒自检、路由显示、无麦K歌伴奏切换、自动更新",
   "forceUpdate": false
 }
