@@ -1,7 +1,7 @@
 {
-  "versionCode": 1180,
-  "versionName": "1.1.8",
-  "downloadUrl": "https://ghfast.top/https://raw.githubusercontent.com/haohan88615/kk-music-update/main/KKMusic-1.1.8-car.apk",
-  "updateLog": "1.话筒音量放大：新增自动增益，说话/敲麦声偏小时自动逐级放大（最高约 8 倍），太响自动收一点防破音\n2.面板新增「自动×倍数」实时显示，手动增益可调到 4.4（每点一次 +0.4）\n3.静音判定阈值降到 120，不再把车机底噪误判成静音反复换通道\n4.保留：44.1k 语音识别优先的 9 组录音配置轮巡、话筒自检、路由显示、无麦K歌伴奏切换、自动更新",
-  "forceUpdate": false
+  "forceUpdate": false,
+  "versionCode": 1190,
+  "updateLog": "1.修复“敲麦有声音但很小”：新增自动增益，按总输出峰≈9000反推倍数，原始峰只有几十也能放大到能听见（自动最高96倍，手动×2.4，合计约230倍）\n2.录音改成立体声采集+取更响那一路下混：车机麦常只挂一路，单声道抓的那路可能被衰减到只剩底噪\n3.噪声门：跟底噪走，安静时不会把底噪一起放大成“嘶”声；超过24000软限幅，不再硬削波破音\n4.修掉“说话要等近1秒”的延迟：录音/回放缓冲改成10ms一块、回放轨压到3块约30ms（之前是几百毫秒）\n5.录音配置轮巡顺序改为48k/44.1k优先、16k兜底；静音判定阈值从120降到4，不再因底噪反复换通道\n6.面板新增：出峰、底噪、块大小/缓冲字节、合计总增益，方便真车继续调",
+  "versionName": "1.1.9",
+  "downloadUrl": "https://ghfast.top/https://raw.githubusercontent.com/haohan88615/kk-music-update/main/KKMusic-1.1.9-car.apk"
 }
